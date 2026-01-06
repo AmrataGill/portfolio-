@@ -183,9 +183,106 @@
       color: #0ff;
     }
     
+    /* Mobile Responsive */
     @media (max-width: 768px) {
-      .hero-text { font-size: 24px; }
-      .section-title { font-size: 22px; }
+      body {
+        padding: 10px;
+      }
+      
+      .hero-text { 
+        font-size: 24px; 
+      }
+      
+      .section-title { 
+        font-size: 20px;
+        letter-spacing: 1px;
+      }
+      
+      .section-title::before,
+      .section-title::after {
+        content: "==";
+        margin: 0 8px;
+      }
+      
+      .terminal-window {
+        padding: 15px;
+        margin: 15px 0;
+      }
+      
+      .terminal-header {
+        font-size: 12px;
+      }
+      
+      .command {
+        font-size: 14px;
+      }
+      
+      .output {
+        font-size: 14px;
+        margin-left: 10px;
+      }
+      
+      .card {
+        padding: 15px;
+      }
+      
+      .card-title {
+        font-size: 16px;
+      }
+      
+      .tag {
+        padding: 4px 8px;
+        margin: 3px;
+        font-size: 12px;
+      }
+      
+      .link {
+        display: block;
+        margin: 10px 0;
+        font-size: 14px;
+      }
+      
+      .year {
+        font-size: 16px;
+      }
+    }
+    
+    /* Tablet */
+    @media (min-width: 769px) and (max-width: 1024px) {
+      .container {
+        max-width: 90%;
+      }
+      
+      .hero-text {
+        font-size: 28px;
+      }
+      
+      .section-title {
+        font-size: 24px;
+      }
+    }
+    
+    /* Very small screens */
+    @media (max-width: 480px) {
+      body {
+        padding: 5px;
+      }
+      
+      .hero-text {
+        font-size: 20px;
+      }
+      
+      .section-title {
+        font-size: 18px;
+      }
+      
+      .terminal-window {
+        padding: 10px;
+      }
+      
+      .card {
+        padding: 12px;
+      }
     }
   </style>
 </head>
@@ -213,7 +310,7 @@
     <div style="text-align: center; margin-top: 30px;">
       <a href="mailto:amratagill@gmail.com" class="link">amratagill@gmail.com</a>
       <a href="tel:+14126792755" class="link">+1-412-679-2755</a>
-      <a href="https://www.linkedin.com/in/amrata-gill" class="link">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/amrata-gill-055a40287/" class="link">LinkedIn</a>
     </div>
   </div>
 
@@ -538,7 +635,7 @@
       
       <div style="margin: 20px 0;">
         <span style="color: #0ff;">LINKEDIN:</span> 
-        <a href="https://www.linkedin.com/in/amrata-gill" style="color: #0ff;">linkedin.com/in/amrata-gill</a>
+        <a href="https://www.linkedin.com/in/amrata-gill-055a40287/" style="color: #0ff; text-decoration: none;">LinkedIn</a>
       </div>
 
       <div style="margin: 40px 0; color: #fff; font-size: 16px;">
